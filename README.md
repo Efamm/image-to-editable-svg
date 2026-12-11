@@ -4,7 +4,7 @@ Convert PNG/JPG images into layered, editable SVGs in Google Colab using a Fast 
 
 Convert raster images (PNG/JPG) into layered, editable SVGs directly in Google Colab—featuring both a **Fast Hybrid Vectoriser** (vector shapes + editable `<text>`) and an **AI Vectoriser** (`Unlimited-SVG`).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/image-to-editable-svg/blob/main/vectoriser.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Efamm/image-to-editable-svg/blob/main/vectoriser.ipynb)
 
 
 ## Included Tools (`vectoriser.ipynb`)
